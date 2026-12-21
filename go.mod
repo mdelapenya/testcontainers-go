@@ -13,8 +13,8 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/magiconair/properties v1.18.13
 	github.com/moby/go-archive v0.3.3
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 	github.com/moby/patternmatcher v0.6.1
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/shirou/gopsutil/v4 v4.26.10
